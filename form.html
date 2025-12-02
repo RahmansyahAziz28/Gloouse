@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="css/style2.css">
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="config.js"></script>
+</head>
+<body>
+    <div class="menu-container">
+        <img src="assets/img/formbg2.png" alt="Menu" class="menu-image">
+
+        <div class="menu-areas">
+            <img class="card" src="assets/img/Card1.png" alt="card">
+            <img class="formtable" src="assets/img/FormTable.png" alt="FormTable">
+
+            <img class="btn-like" src="assets/img/ButtonLike.png" alt="like">
+            <img class="field-username" src="assets/img/FormField.png" alt="username">
+            <input class="input-username" type="text" placeholder="Username" id="usernameInput">
+
+            <img class="field-wallet" src="assets/img/FormField.png" alt="wallet">
+            <input class="input-wallet" type="text" placeholder="Wallet Address" id="walletInput">
+
+            <button id="submitButton" type="button">
+                <img class="btn-submit" src="assets/img/Submit.png" alt="submit">
+            </button>
+
+            <label class="checkbox-area">
+                <input type="checkbox" id="likeRetweetCheck">
+                I have liked and retweeted the post
+            </label>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
